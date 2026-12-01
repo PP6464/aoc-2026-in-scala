@@ -2,13 +2,10 @@ import scala.io.Source
 import scala.collection.mutable.HashMap
 
 def Day1(): Unit = {
-  val source = Source.fromFile("inputs/day1.txt")
-
   // Construct a bag of occurences
   val bag = HashMap[String, Int]()
 
-  source
-    .getLines()
+  getInputLines(1)
     .foreach(line => {
       if (!line.isEmpty)
         bag.updateWith(line) {
@@ -24,7 +21,7 @@ def Day1(): Unit = {
       .map { case (key, _) => key.toInt }
       .product
 
-  val productOfLeastFrequent = 
+  val productOfLeastFrequent =
     bag.toList
       .sortBy(_._2)
       .take(3)
