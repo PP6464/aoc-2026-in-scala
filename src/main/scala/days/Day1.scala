@@ -1,4 +1,3 @@
-import scala.io.Source
 import scala.collection.mutable.HashMap
 
 def Day1(): Unit = {
@@ -32,6 +31,4 @@ def Day1(): Unit = {
   println(productOfLeastFrequent)
 }
 
-@main def day1() = {
-  Day1()
-}
+@main def day1() = Day1()
